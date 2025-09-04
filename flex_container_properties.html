@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Css Template</title>
+</head>
+<style>
+    .About{
+        display: flex;
+        justify-content: space-between;
+        color: black;
+        background-color: white;
+        position: sticky;
+        top: 0;
+        /* padding: 10px 40px;  */
+        border: 2px solid white;
+        
+      
+    }
+    .child {
+   display: flex;
+   margin-right: 40px;
+}
+    .child p{
+        margin-left: 20px;
+    }
+    .burg img{
+        position:relative;
+    }
+    .burg>h3{
+        position: absolute;
+        left: 30px;
+        top: 750px;
+        font-size: 50px;
+        color: grey;
+    }
+    .plate1{
+        display: flex;
+    }
+    .about1 h1{
+        padding-top: 80px;
+        text-align: center;
+    }
+    .about1 h4{
+        padding-left: 40px;
+        margin-right: 200px;
+
+    }
+    .plate{
+        padding-left: 200px;
+        padding-top: 80px;
+    }
+    .about1 h4:nth-of-type(1){
+        padding-left: 270px;
+    }
+    .about1 h4:nth-of-type(3){
+        color: grey;
+        padding-top: 30px;
+    }
+    .menu{
+        display: flex;
+        /* margin-top: 150px; */
+    }
+    .mtext{
+        padding-left: 250px;
+        margin-top: 150px;
+    }
+    .mpic{
+        padding-left: 120px;
+        padding-top: 150px;
+    }
+    .mtext h1{
+        margin-left: 100px;
+    }
+    .ct p{
+      margin-left: 200px;
+      margin-right: 120px;
+    }
+    .ct h1{
+        margin-left: 200px;
+        margin-right: 170px;
+    }
+    .ct h3{
+        margin-left: 200px;
+        margin-right: 170px;
+        color: #607d8b;
+    }
+    .contact{
+        padding-left: 50px;
+    }
+    .in input{
+        width: 71%;
+        padding: 20px;
+        
+    }
+    .in input{
+        margin-left: 260px;
+        margin-right: 200px;
+    }
+    .in button{
+        color: black;
+        background-color: grey;
+        padding: 5px;
+        margin-left: 265px;
+        margin-top: 40px;}
+    
+    /* .in button {
+    color: white;
+    background-color: black;
+    padding: 12px 24px;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+}
+.in button:hover {
+    background-color: #ccc;
+    color: black;
+} */
+
+    .end p{
+        text-align: center;
+        background-color: grey;
+        padding: 40px;
+        
+    }
+</style>
+<body>
+    <div class="About">
+        <p>Gourmet au Catering</p>
+    <div class="child">
+       <p>About</p>
+       <p>Menu</p>
+       <p>Contact</p>
+    </div>
+    </div>
+    <div class="burg">
+      <img src="https://www.w3schools.com/w3images/hamburger.jpg" alt="LOGO">
+      <h3>Le Catering</h3>
+    </div>
+    <div class="plate1">
+        <div class="plate">
+            <img src="https://www.w3schools.com/w3images/tablesetting2.jpg" alt="plate">
+        </div>
+        <div class="about1">
+            <h1>About Catering</h1>
+            <h4>Tradition since 1889</h4>
+            <h4>The Catering was founded in blabla by Mr. Smith in lorem ipsum dolor sit amet, consectetur adipiscing elit consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute iruredolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.We only use seasonal ingredients.</h4>
+            <h4>Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum consectetur adipiscing elit, sed do eiusmod temporincididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</h4>
+        </div>
+    </div>
+    <div class="menu">
+     <div class="mtext">
+        <h1>Our Menu</h1>
+        <h4>Bread Basket</h4>
+        <p>Assortment of fresh baked fruit breads and muffins 5.50</p>
+        <h4>Honey Almond Granola with Fruits</h4>
+        <p>Natural cereal of honey toasted oats, raisins, almonds and dates 7.00</p>
+        <h4>Belgian Waffle</h4>
+        <p>Vanilla flavored batter with malted flour 7.50</p>
+        <h4>Scrambled eggs</h4>
+        <p>Scrambled eggs, roasted red pepper and garlic, with green onions 7.50</p>
+        <h4>Blueberry Pancakes</h4>
+        <p>With syrup, butter and lots of berries 8.50</p>
+       </div>
+     <div class="mpic">
+        <img src="https://www.w3schools.com/w3images/tablesetting.jpg" alt="kerc">
+     </div>
+    </div>
+    <div class="contact">
+        <div class="ct">
+            <h1>Contact</h1>
+            <p>We offer full-service catering for any event, large or small. We understand your needs and we will cater the food to satisfy the biggerst criteria of them all, both look and taste. Do not hesitate to contact us.</p>
+            <h3>Catering Service, 42nd Living St, 43043 New York, NY</h3>
+            <p>You can also contact us by phone 00553123-2323 or email catering@catering.com, or you can send us a message here:</p>
+        </div>
+    </div>
+        <div class="in">
+            <form action="submit">
+                <input type="text" name="name" placeholder="Name"><br>
+                <input type="number" placeholder="How Many people"><br>
+                <input type="datetime-local" name="datetime"><br>
+                <input type="text" placeholder="Message/Special requirements"><br>
+                <button>SEND MESSAGE</button>
+            </form>
+        </div> 
+    </div>
+    <div class="end">
+        <p>Powered by<a href="https://www.w3schools.com/w3css/defaulT.asp">w3.css</a>
+        </p>
+    </div>
+</body>
+</html>
